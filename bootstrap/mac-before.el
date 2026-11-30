@@ -50,10 +50,12 @@ capture its environment. From that, set our environment and `exec-path'."
 
 (defvar *my-pim-dir* "~/pim/")
 
+(message "EMAIL = %s" (getenv "EMAIL"))
+
 (setq *my-sql-regex* "^--.*"
       *my-sql-regex-replacement* ""
+      user-email-address (or (getenv "EMAIL") "jim@jimmenard.com")
       Man-switches "-M /usr/share/man:/usr/local/share/man:/opt/local/share/man"
-      browse-url-generic-program "open"
       dired-use-ls-dired nil
       dumb-jump-default-project "~/src"
       ;; Smoother mouse wheel scrolling

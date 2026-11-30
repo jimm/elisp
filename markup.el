@@ -55,7 +55,6 @@ stores the text in the kill ring."
                 ((eq major-mode 'markdown-mode)
                  (concat "[[" (cdr text-and-link) "][" (car text-and-link) "]]"))
                 (t (error my-markup-bad-mode-msg)))))
-    (message "converted: %s" converted) ;DEBUG
     (with-temp-buffer
       (insert converted)
       (clipboard-kill-ring-save (point-min) (point-max)))))

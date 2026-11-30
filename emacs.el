@@ -822,8 +822,8 @@ a simple algorithm that may grow over time if needed."
 			      (car date-list)
 			      (caddr date-list)))))
 
-                                        ;(setq browse-url-generic-program "mozilla-firefox")
-(setq browse-url-generic-program "open")
+;;(setq browse-url-generic-program "mozilla-firefox")
+;; It's set to "open" in mac-before.el
 
                                         ; Java class Javadoc lookup
 (defvar *my-javadoc-url*

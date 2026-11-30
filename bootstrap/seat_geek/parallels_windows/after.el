@@ -39,10 +39,7 @@ here."
 (defvar work-orgs-dir "seat_geek"
   "Name of $pim/orgs/work subdir where I keep work-related Org mode files.")
 
-(setq dired-use-ls-dired nil
-      browse-url-generic-program "open"
-      Man-switches "-M /usr/share/man:/usr/local/share/man"
-      sql-sqlite-program "sqlite3"
+(setq Man-switches "-M /usr/share/man:/usr/local/share/man"
       rubocopfmt-rubocop-command "rubocop-daemon-wrapper")
 
 ;; Org Mode jira: link
