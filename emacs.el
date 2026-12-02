@@ -407,7 +407,9 @@ unchanged."
 
 ;;; Flyspell mode
 (defalias 'facw #'flyspell-auto-correct-word)
+(defalias 'fix-word #'flyspell-auto-correct-word)
 (defalias 'facp #'flyspell-auto-correct-previous-word)
+(defalias 'fix-previous-word #'flyspell-auto-correct-previous-word)
 
 ;;; Markdown
 (ignore-errors		       ; some systems don't have markdown-mode
