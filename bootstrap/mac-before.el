@@ -55,6 +55,7 @@ capture its environment. From that, set our environment and `exec-path'."
 (setq *my-sql-regex* "^--.*"
       *my-sql-regex-replacement* ""
       user-email-address (or (getenv "EMAIL") "jim@jimmenard.com")
+      browse-url-generic-program "open"
       Man-switches "-M /usr/share/man:/usr/local/share/man:/opt/local/share/man"
       dired-use-ls-dired nil
       dumb-jump-default-project "~/src"
