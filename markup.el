@@ -10,14 +10,14 @@
   (let ((bounds (bounds-of-thing-at-point 'symbol))
         (code-word-char (cond ((eq major-mode 'org-mode) "~")
                               ((eq major-mode 'markdown-mode) "`")
-                              (t (error my-markup-bad-mode-msg))))
+                              (t (error my-markup-bad-mode-msg)))))
     (goto-char (cdr bounds))
     (insert code-word-char)
     (goto-char (car bounds))
     (insert code-word-char)
     (goto-char (+ 2 (cdr bounds)))      ; move point after sym+tilde
     (unless (string-equal "\n" (thing-at-point 'char t))
-      (forward-char)))))
+      (forward-char))))
 
 ;; Org <-> Markdown link conversion
 
