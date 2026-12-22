@@ -12,6 +12,10 @@
 ;; Salesforce. Java isn't right, but it's close enough.
 (add-to-list 'auto-mode-alist '("\\.cls$" . java-mode))
 
+;; gRPC .proto files.
+(add-to-list 'auto-mode-alist '("\\.proto$" . go-mode)) ; good enough for now
+
+
 (defun trr-path (&optional arg)
   "Copies relative path of file visited by current buffer from parent dir
 ~/src/trr to the kill ring and GUI clipboard. Returns relative path.
